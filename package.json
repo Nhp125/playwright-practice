@@ -1,0 +1,12 @@
+{
+  "name": "playwright-practice-exercises",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:cart": "playwright test exercises/02-cart-assertions/cart-exercise.spec.js --project=chromium",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.2"
+  }
+}
